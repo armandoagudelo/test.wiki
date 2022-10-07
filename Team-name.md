@@ -12,6 +12,7 @@ flowchart TD;
       C[[3. This is the text in the box]];
       D[[4. This is the text in the box]];
       E[[5. This is the text in the box]];
+      click B "https://www.github.com" "Link for B" _blank
       A-->B;
       B-->C;
       C-->D;
