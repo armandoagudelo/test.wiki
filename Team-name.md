@@ -1,10 +1,8 @@
 Here is a simple flow chart:
 
 ```mermaid
-graph TD;
-A;
-A-->B;
-
+flowchart TD;
+A[This is the text in the box];
     A-->B;
     A-->C;
     B-->D;
