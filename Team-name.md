@@ -24,9 +24,7 @@ flowchart TD;
 <details><summary>Detail</summary>
 <p>
 
-#### We can hide anything, even code!
-
-### Another section
+#### Another section
 
 </p>
 </details>
