@@ -1,7 +1,7 @@
 Here is a simple flow chart:
 
 ```mermaid
-flowchart TD
+flowchart TD;
 subgraph [Subgraph title]
     A[[1. This is the text in the box]];
     B[[2. This is the text in the box]];
