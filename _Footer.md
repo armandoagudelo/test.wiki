@@ -1,12 +1,11 @@
-`<!DOCTYPE html>
-<html>
-<head>
-<title>Page Title</title>
-</head>
-<body>
+### The team
 
-<h1>My First Heading</h1>
-<p>My first paragraph.</p>
+* [Team member one](mailto:armando.quintero@coxautoinc.com)
+* Team member two
+* Team member three
+* Team member four
 
-</body>
-</html>`
+### Communication channels
+
+* Platform one
+* Platform two
