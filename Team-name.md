@@ -6,6 +6,7 @@ Here is a simple flow chart:
 flowchart TD;
 
     subgraph section [Diagram]
+
       A[[1. This is the text in the box]];
       B[[2. This is the text in the box]];
       C[[3. This is the text in the box]];
