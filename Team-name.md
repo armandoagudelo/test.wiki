@@ -7,13 +7,11 @@ B[2. This is the text in the box];
 C[3. This is the text in the box];
 D[4. This is the text in the box];
 E[5. This is the text in the box];
-F[Note];
     A-->B;
     B-->C;
     C-->D;
     D-->E;
-    E-->F;
-    F-->B;
+    E-->|Note|B;
 ```
 
 
