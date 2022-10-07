@@ -26,9 +26,7 @@ flowchart TD;
 
 #### We can hide anything, even code!
 
-```ruby
-   puts "Hello World"
-```
+### Another section
 
 </p>
 </details>
